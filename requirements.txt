@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+PyPDF2
+python-docx
+hashlib
+json
